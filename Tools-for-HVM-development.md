@@ -52,6 +52,16 @@
 - [ThreadSanitizer is a data race detection tool](https://doc.rust-lang.org/nightly/unstable-book/compiler-flags/sanitizer.html#threadsanitizer)
 - [Miri](https://github.com/rust-lang/miri), the interpreter for Rust's mid-level intermediate representation
 
+## General debuggers / profilers
+- LLDB: https://lldb.llvm.org
+  - Install instructions for Helix Editor: https://github.com/helix-editor/helix/wiki/Debugger-Configurations#install-debuggers
+- Ghidra, open-source disassembler / reverse engineering tool similar to IDA Pro: https://ghidra-sre.org https://en.wikipedia.org/wiki/Ghidra
+- Valgrind: https://valgrind.org
+  - Callgrind: https://valgrind.org/docs/manual/cl-manual.html
+  - Cachegrind: https://valgrind.org/docs/manual/cg-manual.html
+  - KCachegrind: https://kcachegrind.sourceforge.net/html/Home.html
+- GDB: https://www.sourceware.org/gdb
+
 ## LLVM related links
 - Intro to LLVM IR: https://mukulrathi.com/create-your-own-programming-language/llvm-ir-cpp-api-tutorial/
 - Linking previously compiled object files with generated LLVM IR when JIT-linking: https://llvm.org/docs/JITLink.html#jit-linking
