@@ -1,5 +1,3 @@
-Welcome to the HVM wiki!
-
 # Learning materials
 - https://zicklag.github.io/blog/interaction-nets-combinators-calculus
 - https://github.com/HigherOrderCO/HVM/blob/master/guide/HOW.md
