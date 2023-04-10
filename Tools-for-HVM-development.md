@@ -40,6 +40,7 @@
 - Show generated Assembly / LLVM IR: https://crates.io/crates/cargo-show-asm 
   - https://rustc-dev-guide.rust-lang.org/backend/debugging.html#get-your-hands-on-raw-llvm-input
 - Static, whole program stack usage analyzer: https://crates.io/crates/cargo-call-stack
+- [Crux](https://crux.galois.com) uses symbolic reasoning to check tests exhaustively, on all possible inputs, rather than on a smaller number of fixed or randomly-chosen values. In this way, Crux improves the coverage possible with [property-based testing](https://www.drmaciver.com/2016/03/the-easy-way-to-get-started-with-property-based-testing/)
 
 ## LLVM IR related tools
 - Static analysis on LLVM IR: https://crates.io/crates/llvm-ir-analysis
