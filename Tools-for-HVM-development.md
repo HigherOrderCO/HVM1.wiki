@@ -53,6 +53,16 @@
 - [ThreadSanitizer is a data race detection tool](https://doc.rust-lang.org/nightly/unstable-book/compiler-flags/sanitizer.html#threadsanitizer)
 - [Miri](https://github.com/rust-lang/miri), the interpreter for Rust's mid-level intermediate representation
 
+## Testing
+- Prop testing:
+  - https://altsysrq.github.io/proptest-book/intro.html
+  - https://crates.io/crates/arbitrary
+  - https://docs.rs/proptest-arbitrary/latest/proptest_arbitrary/
+  - Blog post about prop testing: https://www.greyblake.com/blog/property-based-testing-in-rust-with-arbitrary/
+  - Podcast episode about prop testing: https://oxide.computer/podcasts/oxide-and-friends/1272104
+- Fuzz testing:
+  - https://rust-fuzz.github.io/book/introduction.html
+
 ## General debuggers / profilers
 - LLDB: https://lldb.llvm.org
   - Install instructions for Helix Editor: https://github.com/helix-editor/helix/wiki/Debugger-Configurations#install-debuggers
