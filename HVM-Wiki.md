@@ -9,6 +9,7 @@
 - This book contains the optimal beta-reduction algorithm: [The Optimal Implementation of Functional Programming Languages](https://www.amazon.com/Implementation-Functional-Programming-Languages-Theoretical/dp/0521621127)
 
 ## Background
+- Yves Lafont - Interaction nets (1989) https://dl.acm.org/doi/10.1145/96709.96718
 - Optimal reductions in the lambda calculus: http://pauillac.inria.fr/~levy/confer-2/ppr1/node61.html
 - Levy, optimal reductions in the lambda calculus: https://pauillac.inria.fr/~levy/pubs/80curry.pdf
 - John Lamping's abstract algorithm for optimal beta reduction: https://dl.acm.org/doi/abs/10.1145/96709.96711
