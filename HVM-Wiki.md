@@ -3,10 +3,17 @@
 - https://github.com/HigherOrderCO/HVM/blob/master/guide/HOW.md
 - Twitter thread: https://twitter.com/VictorTaelin/status/1588332432587005952
 - https://github.com/VictorTaelin/HOC/blob/master/summary_for_gpt.txt
-- Yves Lafon paper on Interaction Combinators from 1997: https://www.semanticscholar.org/paper/Interaction-Combinators-Lafont/6cfe09aa6e5da6ce98077b7a048cb1badd78cc76
+- Yves Lafont's paper on Interaction Combinators from 1997: https://www.semanticscholar.org/paper/Interaction-Combinators-Lafont/6cfe09aa6e5da6ce98077b7a048cb1badd78cc76
 - Formalization of the Interaction Calculus in Kind: https://github.com/HigherOrderCO/Wikind/blob/master/IC/_.kind2
 - Other blog posts tagged by zicklag tagged #HVM: https://zicklag.github.io/blog/tags/hvm/
 - This book contains the optimal beta-reduction algorithm: [The Optimal Implementation of Functional Programming Languages](https://www.amazon.com/Implementation-Functional-Programming-Languages-Theoretical/dp/0521621127)
+
+## Background
+- Optimal reductions in the lambda calculus: http://pauillac.inria.fr/~levy/confer-2/ppr1/node61.html
+- Levy, optimal reductions in the lambda calculus: https://pauillac.inria.fr/~levy/pubs/80curry.pdf
+- John Lamping's abstract algorithm for optimal beta reduction: https://dl.acm.org/doi/abs/10.1145/96709.96711
+- An Overview of Lambda-Calculus Optimal Reductions and of their Implementation: https://cs.au.dk/~gerth/MC/99/LambdaReduction/index.html
+- Optimality and inefficiency: what isn't a cost model of the lambda calculus? https://dl.acm.org/doi/10.1145/232629.232639
 
 ## Videos
 - This video from Yves Lafont (1995) shows some interaction net reductions (only visual, without explanation): https://www.youtube.com/watch?v=_uIGQ1biCXY
