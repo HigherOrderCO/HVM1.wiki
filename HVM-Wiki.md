@@ -30,7 +30,7 @@
 - https://github.com/VictorTaelin/absal-ex
 - https://github.com/VictorTaelin/absal-rs
 - https://github.com/VictorTaelin/Symmetric-Interaction-Calculus
-- https://github.com/victortaelin/abstract-algorithm
+- https://github.com/VictorTaelin/abstract-algorithm
 - https://github.com/MaisaMilena/Formality-Net-Animator
 - https://github.com/VictorTaelin/Formality
 - https://github.com/Soonad/Formality-Core
