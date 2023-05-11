@@ -29,6 +29,7 @@
 ## Interesting adjacent work / precursors to HVM / Kind
 - https://github.com/VictorTaelin/absal-ex
 - https://github.com/VictorTaelin/absal-rs
+- https://github.com/VictorTaelin/Symmetric-Interaction-Calculus
 - https://github.com/victortaelin/abstract-algorithm
 - https://github.com/MaisaMilena/Formality-Net-Animator
 - https://github.com/VictorTaelin/Formality
