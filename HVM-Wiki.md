@@ -40,3 +40,17 @@
 - Yves Lafont's original website: https://web.archive.org/web/20171209023501/http://iml.univ-mrs.fr/~lafont/recherche.html
 - The Binary Lambda Calculus: https://tromp.github.io/cl/cl.html
 - Chemlambda: https://chemlambda.github.io/index.html
+
+## Other links
+- Interaction nets: programming language design and implementation
+https://www.user.tu-berlin.de/o.runge/tfs/workshops/gtvmt08/Program/paper_38.pdf 
+- Design and implementation of a low-level language for interaction nets:
+https://core.ac.uk/download/pdf/30611893.pdf 
+- Macros for Interaction Nets:
+http://www.lsv.fr/Publis/PAPERS/PDF/SM-tg04.pdf
+- Extensions for Interaction Nets (about nested pattern matching)
+https://publik.tuwien.ac.at/files/PubDat_194660.pdf
+- Partial Evaluation for Interaction nets (Inline?):
+http://pagesperso.ls2n.fr/~bechet-d/Documents/LIENS-1992-Bec-WSA92-recompiled-2003-07-22-draft.pdf 
+- An Implementation Model for Interaction Nets:
+https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?TERMGRAPH2014.5.pdf
